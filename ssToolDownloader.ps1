@@ -126,6 +126,7 @@ $Groups = [ordered]@{
         'https://github.com/sadreck/Spartacus/releases/download/v2.2.2/Spartacus-v2.2.2-x64.zip'
         'https://github.com/TheCruZ/BootViewer/releases/download/v1.1.1/BootViewer-amd64.exe'
         'https://github.com/MeowTonynoh/MeowClientFucker/releases/download/V1.1/MeowClientFucker.exe'
+        'https://github.com/deplifyxy/Hong-Kong-Task-Parser/releases/download/Forensics/HongKong.exe'
         'https://github.com/MeowTonynoh/MeowResolver/releases/download/v.1.1/MeowResolver.exe'
     )
     'detect.ac tools' = @(
